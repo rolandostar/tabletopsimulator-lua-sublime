@@ -1,3 +1,9 @@
+# [DEPRECATED]
+
+Project is no longer mantained, alternative by Wunditta:
+
+https://github.com/wunditta/sublime-tabletop-simulator-editor
+
 # Tabletop Simulator Lua Plugin for Sublime Text
 
 
